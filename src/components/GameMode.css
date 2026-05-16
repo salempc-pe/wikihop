@@ -1,0 +1,170 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+}
+
+.game-header {
+  position: sticky;
+  top: 0;
+  background-color: rgba(237, 224, 196, 0.95);
+  backdrop-filter: blur(4px);
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--sepia);
+  z-index: 100;
+  font-family: var(--font-body);
+}
+
+.header-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wiki-brand {
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: var(--sepia);
+}
+
+.step-counter {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--tinta);
+}
+
+.destination {
+  font-size: 14px;
+  color: var(--vinculo);
+}
+
+.btn-rendirse {
+  border: none;
+  background: none;
+  padding: 8px;
+  font-size: 14px;
+  color: var(--sepia);
+  text-decoration: underline;
+}
+
+.btn-rendirse:hover {
+  background: none;
+  border: none;
+  color: var(--tinta);
+}
+
+.history-scroller {
+  padding: 8px 16px;
+  white-space: nowrap;
+  overflow-x: auto;
+  font-size: 12px;
+  color: var(--vinculo);
+  border-bottom: 1px dashed var(--dorado-claro);
+  -webkit-overflow-scrolling: touch;
+}
+
+.history-scroller::-webkit-scrollbar {
+  height: 2px;
+}
+.history-scroller::-webkit-scrollbar-thumb {
+  background: var(--dorado-claro);
+}
+
+.play-area {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.art-zone {
+  width: 100%;
+  height: auto; /* Permitimos que el arte maneje su altura naturalmente */
+  min-height: unset;
+  background: transparent; /* Mismo fondo crema de la página */
+  border: none; /* Sin recuadros ni bordes */
+  display: flex;
+  justify-content: flex-start; /* Justificado desde la izquierda */
+  align-items: flex-start;
+  overflow: visible;
+  padding: 16px 16px 0 16px; /* Alineado horizontalmente con el resto del cuerpo */
+}
+
+.art-zone svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.article-title {
+  padding: 24px 16px 8px;
+  font-size: 32px;
+  color: var(--tinta);
+}
+
+.loading-state {
+  text-align: center;
+  padding: 40px;
+  font-style: italic;
+  color: var(--sepia);
+  font-size: 16px;
+}
+
+.articulo-cuerpo {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--tinta);
+  padding: 0 16px 40px;
+  max-width: 100%;
+}
+
+.articulo-cuerpo p {
+  margin-bottom: 16px;
+}
+
+.articulo-cuerpo h2 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  color: var(--tinta);
+  margin-top: 28px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--dorado);
+  padding-bottom: 4px;
+}
+
+.articulo-cuerpo h3, .articulo-cuerpo h4 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--tinta);
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.articulo-cuerpo ul, .articulo-cuerpo ol {
+  margin-bottom: 16px;
+  padding-left: 24px;
+}
+
+.articulo-cuerpo li {
+  margin-bottom: 8px;
+}
+
+.wiki-link {
+  color: var(--vinculo);
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  cursor: pointer;
+  padding: 6px 2px; /* touch target amplio */
+  display: inline;
+  transition: all 0.2s ease;
+}
+
+.wiki-link:hover, .wiki-link:active {
+  color: var(--vinculo-hover);
+  background-color: rgba(139, 58, 58, 0.08);
+  border-radius: 2px;
+}

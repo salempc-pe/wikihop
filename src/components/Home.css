@@ -1,0 +1,100 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.home-header h1 {
+  font-size: 48px;
+  color: var(--tinta);
+  margin-bottom: 8px;
+}
+
+.home-header p {
+  font-family: var(--font-display);
+  font-size: 20px;
+  color: var(--sepia);
+  font-style: italic;
+  margin-bottom: 40px;
+}
+
+.modos-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.modo-card {
+  background-color: var(--papiro-oscuro);
+  border: 1px solid var(--dorado);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 4px 12px rgba(107, 76, 42, 0.1);
+  /* Sutil borde estilo caligrafía */
+  border-image: linear-gradient(to right, transparent, var(--dorado), transparent) 1;
+}
+
+.modo-card h2 {
+  font-size: 24px;
+  color: var(--tinta);
+}
+
+.modo-card p {
+  font-size: 16px;
+  color: var(--sepia);
+  margin-bottom: 8px;
+}
+
+.dificultades {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.dificultades button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.form-personalizado {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.form-personalizado input[type="text"],
+.form-personalizado input[type="number"] {
+  font-family: var(--font-body);
+  padding: 12px;
+  font-size: 16px;
+  background-color: var(--papiro);
+  border: 1px solid var(--sepia);
+  color: var(--tinta);
+  outline: none;
+}
+
+.form-personalizado input:focus {
+  border-color: var(--dorado);
+}
+
+.checkbox-limite {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--sepia);
+  cursor: pointer;
+}
+
+.error-texto {
+  color: var(--vinculo);
+  font-size: 14px;
+  text-align: center;
+}

@@ -1,0 +1,94 @@
+.wiki-art-container {
+  width: 100%;
+  /* Ajustamos altura mínima pero permitimos flujo natural */
+  min-height: 160px;
+  height: auto;
+  position: relative;
+  /* Fondo transparente heredado del cuerpo crema */
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Justificado desde la izquierda */
+  justify-content: flex-start;
+  padding: 12px 0;
+  margin-bottom: 8px;
+}
+
+.ascii-canvas-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start; /* Alinear a la izquierda */
+  overflow: visible;
+}
+
+.ascii-canvas {
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+  font-size: clamp(8px, 2.5vw, 12px); /* Responsivo según pantalla */
+  line-height: 1.2;
+  color: var(--sepia);
+  margin: 0;
+  white-space: pre;
+  text-align: left; /* Arte ASCII se alinea normalmente a la izquierda, centrado por flexbox */
+  user-select: none;
+  transition: opacity 0.3s ease;
+}
+
+/* Efecto de desvanecimiento para simular escritura antigua */
+.fade-in-ascii {
+  animation: asciiFadeIn 0.8s ease-out forwards;
+}
+
+@keyframes asciiFadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 0.85; transform: translateY(0); } /* Opacidad sutil para que parezca tinta sobre papel */
+}
+
+/* Efecto de parpadeo para el estado de cargando */
+.shimmer-text {
+  animation: textPulse 1.5s infinite ease-in-out;
+  opacity: 0.6;
+}
+
+@keyframes textPulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+.art-status-overlay {
+  margin-top: 6px;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-style: italic;
+  color: var(--sepia);
+  opacity: 0.65;
+  pointer-events: none;
+  align-self: flex-start;
+}
+
+.art-status-overlay.mood {
+  font-family: var(--font-body);
+  font-size: 11px;
+  opacity: 0.6;
+  letter-spacing: 0.5px;
+  text-transform: lowercase;
+  margin-top: 4px;
+}
+
+.art-status-overlay.error {
+  opacity: 0.5;
+  color: var(--vinculo);
+  margin-top: 4px;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: .6; }
+  50% { opacity: .3; }
+}
